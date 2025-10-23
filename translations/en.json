@@ -1,0 +1,172 @@
+{
+  "nav": {
+    "brand": "Syria Events",
+    "home": "Home",
+    "events": "Events",
+    "about": "About",
+    "contact": "Contact",
+    "toggleNav": "Toggle navigation"
+  },
+  "buttons": {
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode",
+    "language": "AR",
+    "browseEvents": "Browse Events",
+    "viewDetails": "View Details",
+    "viewAllEvents": "View All Events",
+    "submit": "Submit",
+    "bookNow": "Book Now",
+    "addToCalendar": "Add to Calendar",
+    "share": "Share",
+    "clearFilters": "Clear Filters",
+    "confirmBooking": "Confirm Booking",
+    "cancel": "Cancel"
+  },
+  "hero": {
+    "title": "Discover the Best Events in Syria",
+    "subtitle": "Comprehensive platform for cultural, artistic and entertainment events"
+  },
+  "team": {
+    "title": "Project Team",
+    "rahaf": "Rahaf Al-Ahmar (rahaf_189607 -c5)",
+    "osama": "Mhd Osama Al-Kurdi (Mhd_osama_233572 -c5)",
+    "alaa": "Alaa Badawi (alaa_144858 -c2)",
+    "charbel": "Charbel Kabousha (shrbrl_245573 -c5)",
+    "ghufran": "Ghufran Barkhash (ghfran_203618 -c4)"
+  },
+  "categories": {
+    "title": "Browse by Category",
+    "subtitle": "Choose your category",
+    "music": "Music",
+    "arts": "Arts",
+    "festival": "Festival",
+    "theater": "Theater",
+    "shopping": "Shopping"
+  },
+  "featuredEvents": {
+    "title": "Featured Events",
+    "subtitle": "Don't miss these upcoming events",
+    "event1": {
+      "title": "Music Concert at Damascus Citadel",
+      "description": "A special musical evening in the heart of the capital"
+    },
+    "event2": {
+      "title": "Contemporary Fine Art Exhibition",
+      "description": "Works by distinguished Syrian artists"
+    },
+    "event3": {
+      "title": "Jasmine Flower Festival",
+      "description": "An annual celebration of the scent of Damascus"
+    }
+  },
+  "carousel": {
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "latestEvents": {
+    "title": "Latest Events",
+    "subtitle": "Recently added",
+    "event1": {
+      "title": "Music Concert at Damascus Citadel",
+      "location": "Damascus Citadel, Old Damascus",
+      "description": "A special musical evening by the 'Asala' band for Arabic music..."
+    },
+    "event2": {
+      "title": "Contemporary Fine Art Exhibition",
+      "location": "Al-Shaab Hall, Damascus",
+      "description": "Featuring works by emerging and veteran Syrian artists..."
+    },
+    "event3": {
+      "title": "Jasmine Flower Festival",
+      "location": "Tishreen Park, Damascus",
+      "description": "An annual celebration of the scent of Damascus with various cultural activities..."
+    }
+  },
+  "footer": {
+    "description": "Your first platform to discover featured events",
+    "quickLinks": "Quick Links",
+    "contactUs": "Contact Us",
+    "copyright": "© 2025 Syria Events. All rights reserved",
+    "facebook": "Follow us on Facebook",
+    "twitter": "Follow us on Twitter",
+    "instagram": "Follow us on Instagram"
+  },
+  "eventsPage": {
+    "title": "All Events",
+    "subtitle": "Discover and browse all available events in your city",
+    "search": "Search",
+    "searchPlaceholder": "Search for an event...",
+    "category": "Category",
+    "allCategories": "All Categories",
+    "date": "Date",
+    "searchLabel": "Search for an event by name",
+    "categoryLabel": "Filter events by category",
+    "dateLabel": "Filter events by date",
+    "resultsFound": "Found",
+    "event": "event(s)",
+    "noResults": "No events match your search",
+    "tryAgain": "Try changing your search criteria or"
+  },
+  "eventPage": {
+    "details": "Event Details",
+    "relatedEvents": "Related Events",
+    "noRelated": "No related events found",
+    "description": "Detailed Description",
+    "location": "Location",
+    "bookingTitle": "Book Event",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "tickets": "Number of Tickets",
+    "bookingNote": "Booking details will be sent to your email."
+  },
+  "aboutPage": {
+    "title": "About Syria Events",
+    "subtitle": "Your trusted platform to discover the best local events",
+    "vision": "Our Vision",
+    "visionText": "We strive to be the first and most comprehensive platform for displaying cultural, entertainment and sports events in Syria. We believe that community events bring people together and enrich cultural life.",
+    "mission": "Our Mission",
+    "missionText": "Providing an easy-to-use platform connecting event organizers with interested audiences. We provide accurate and up-to-date information about upcoming events with advanced search and filtering capabilities.",
+    "teamTitle": "Our Team",
+    "teamSubtitle": "People working on developing the platform",
+    "policiesTitle": "Event Submission Policies",
+    "policiesTerms": "Event Publishing Terms:",
+    "policy1": "Event must be local and legal",
+    "policy2": "Provide accurate and complete information",
+    "policy3": "Use clear, high-quality images",
+    "policy4": "Commit to ethical and community standards",
+    "policy5": "Update information if changes occur",
+    "addEvent": "Want to add an event?",
+    "contactUsPrompt": "Contact us via the",
+    "contactPageLink": "contact page"
+  },
+  "contactPage": {
+    "title": "Contact Us",
+    "subtitle": "We are here to answer your questions and help you",
+    "formTitle": "Send us a message",
+    "success": "Sent successfully!",
+    "successMsg": "Thank you for contacting us. We will get back to you as soon as possible.",
+    "error": "Error!",
+    "errorMsg": "Please check the entered data",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "emailHint": "We will not share your email with any third party",
+    "subject": "Subject (optional)",
+    "subjectOption": "Choose a subject",
+    "subjectGeneral": "General inquiry",
+    "subjectAdd": "Add an event",
+    "subjectTech": "Technical issue",
+    "subjectSuggestion": "Suggestion or improvement",
+    "subjectComplaint": "Complaint",
+    "message": "Message",
+    "messagePlaceholder": "Write your message here...",
+    "privacy": "I agree to the",
+    "privacyLink": "Privacy Policy",
+    "contactInfo": "Contact Information",
+    "address": "Address",
+    "addressValue": "University Street, Building 25\nCity, Syria",
+    "workingHours": "Working Hours",
+    "workingHoursValue": "Sunday - Thursday: 9:00 AM - 5:00 PM\nFriday - Saturday: Closed",
+    "followUs": "Follow Us",
+    "followUsMsg": "Follow us on social media"
+  }
+}

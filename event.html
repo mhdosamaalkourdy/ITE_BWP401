@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="eventPage.details">Event Details - Syria Events</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body data-bs-theme="light" class="event-detail-page">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <i class="fas fa-calendar-star me-2"></i>
+                <span data-i18n="nav.brand">Syria Events</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center me-lg-3 mb-3 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home me-1"></i>
+                            <span data-i18n="nav.home">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="events.html">
+                            <i class="fas fa-calendar-days me-1"></i>
+                            <span data-i18n="nav.events">Events</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            <i class="fas fa-info-circle me-1"></i>
+                            <span data-i18n="nav.about">About</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope me-1"></i>
+                            <span data-i18n="nav.contact">Contact</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center justify-content-center gap-2">
+                    <button class="btn btn-outline-primary btn-sm" id="darkModeBtn" aria-label="Toggle dark mode">
+                        🌙 <span data-i18n="buttons.darkMode">Dark Mode</span>
+                    </button>
+                    <button class="btn btn-outline-success btn-sm" id="langBtn" aria-label="Change language">
+                        🌐 <span id="langBtnText">EN</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="bg-primary text-white py-5">
+        <div class="container text-center">
+            <h1 class="display-5 fw-bold" id="eventTitleHeader"></h1>
+            <p class="lead" id="eventCategoryHeader"></p>
+        </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="container py-3">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html" data-i18n="nav.home">Home</a></li>
+                <li class="breadcrumb-item"><a href="events.html" data-i18n="nav.events">Events</a></li>
+                <li class="breadcrumb-item active" aria-current="page" id="breadcrumbEventTitle"></li>
+            </ol>
+        </nav>
+    </div>
+
+    <!-- Event Details -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm mb-4">
+                        <img src="" class="card-img-top" alt="" id="eventImage">
+                        <div class="card-body p-4">
+                            <h1 class="card-title mb-3" id="eventDetailTitle"></h1>
+                            <div class="d-flex flex-wrap gap-3 mb-4">
+                                <span class="badge bg-primary p-2"><i class="fas fa-calendar-days me-2"></i><span
+                                        id="eventDate"></span></span>
+                                <span class="badge bg-info p-2"><i class="fas fa-map-marker-alt me-2"></i><span
+                                        id="eventLocation"></span></span>
+                                <span class="badge bg-warning text-dark p-2"><i class="fas fa-tag me-2"></i><span
+                                        id="eventCategory"></span></span>
+                            </div>
+                            <h4 class="mb-3" data-i18n="eventPage.description">Detailed Description</h4>
+                            <p id="eventDescription"></p>
+                            <div class="d-flex flex-wrap gap-2 mt-4">
+                                <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#bookingModal">
+                                    <i class="fas fa-ticket me-2"></i><span data-i18n="buttons.bookNow">Book Now</span>
+                                </button>
+                                <button class="btn btn-outline-secondary" id="addToCalendarBtn">
+                                    <i class="fas fa-calendar-plus me-2"></i><span data-i18n="buttons.addToCalendar">Add
+                                        to Calendar</span>
+                                </button>
+                                <div class="dropdown">
+                                    <button class="btn btn-outline-secondary dropdown-toggle" type="button"
+                                        id="shareDropdown" data-bs-toggle="dropdown" aria-expanded="false"
+                                        data-i18n="buttons.share">
+                                        Share
+                                    </button>
+                                    <ul class="dropdown-menu" aria-labelledby="shareDropdown">
+                                        <li><a class="dropdown-item" href="#" id="shareFacebook"><i
+                                                    class="fab fa-facebook-f me-2"></i>Facebook</a></li>
+                                        <li><a class="dropdown-item" href="#" id="shareTwitter"><i
+                                                    class="fab fa-twitter me-2"></i>Twitter</a></li>
+                                        <li><a class="dropdown-item" href="#" id="shareWhatsapp"><i
+                                                    class="fab fa-whatsapp me-2"></i>WhatsApp</a></li>
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+                                        <li><a class="dropdown-item" href="#" id="copyLinkBtn"><i
+                                                    class="fas fa-link me-2"></i>Copy Link</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h4 class="mb-4" data-i18n="eventPage.relatedEvents">Related Events</h4>
+                            <div id="relatedEvents" class="list-group list-group-flush">
+                                <!-- Related events will be dynamically inserted here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="bookingModalLabel"><i class="fas fa-ticket me-2"></i><span
+                            data-i18n="eventPage.bookingTitle">Book Event</span>: <span id="modalEventTitle"></span>
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="bookingForm" novalidate>
+                        <div class="mb-3">
+                            <label for="bookingName" class="form-label" data-i18n="eventPage.fullName">Full Name</label>
+                            <input type="text" class="form-control" id="bookingName" required minlength="3">
+                        </div>
+                        <div class="mb-3">
+                            <label for="bookingEmail" class="form-label" data-i18n="eventPage.email">Email
+                                Address</label>
+                            <input type="email" class="form-control" id="bookingEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="bookingTickets" class="form-label" data-i18n="eventPage.tickets">Number of
+                                Tickets</label>
+                            <input type="number" class="form-control" id="bookingTickets" value="1" min="1" required>
+                        </div>
+                        <div class="alert alert-info small" role="alert">
+                            <i class="fas fa-info-circle me-2"></i><span data-i18n="eventPage.bookingNote">Booking
+                                details will be sent to your email.</span>
+                        </div>
+                        <div class="d-flex justify-content-end gap-2">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                data-i18n="buttons.cancel">Cancel</button>
+                            <button type="submit" class="btn btn-primary" data-i18n="buttons.confirmBooking">Confirm
+                                Booking</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="mb-3"><i class="fas fa-calendar-star me-2"></i><span data-i18n="nav.brand">Syria Events
+                            Guide</span></h5>
+                    <p class="text-white-50" data-i18n="footer.description">Your first platform to discover featured
+                        events</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="mb-3" data-i18n="footer.quickLinks">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50 text-decoration-none"><i
+                                    class="fas fa-home me-2"></i><span data-i18n="nav.home">Home</span></a></li>
+                        <li><a href="events.html" class="text-white-50 text-decoration-none"><i
+                                    class="fas fa-calendar me-2"></i><span data-i18n="nav.events">Events</span></a></li>
+                        <li><a href="about.html" class="text-white-50 text-decoration-none"><i
+                                    class="fas fa-info me-2"></i><span data-i18n="nav.about">About</span></a></li>
+                        <li><a href="contact.html" class="text-white-50 text-decoration-none"><i
+                                    class="fas fa-envelope me-2"></i><span data-i18n="nav.contact">Contact</span></a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="mb-3" data-i18n="footer.contactUs">Contact Us</h5>
+                    <p class="text-white-50">
+                        <i class="fas fa-envelope me-2"></i>info@syriaevents.sy<br>
+                        <i class="fas fa-phone me-2"></i>+963 11 123 4567
+                    </p>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="text-center text-white-50">
+                <p class="mb-0" data-i18n="footer.copyright">© 2025 Syria Events. All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="btn btn-primary rounded-circle position-fixed bottom-0 end-0 m-4" id="scrollTopBtn"
+        style="display: none; width: 50px; height: 50px;">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

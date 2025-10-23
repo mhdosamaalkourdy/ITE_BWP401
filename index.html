@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فعاليات سوريا - الصفحة الرئيسية</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body data-bs-theme="light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <i class="fas fa-calendar-star me-2"></i>
+                <span data-i18n="nav.brand">Syria Events</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center me-lg-3 mb-3 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            <i class="fas fa-home me-1"></i>
+                            <span data-i18n="nav.home">Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">
+                            <i class="fas fa-calendar-days me-1"></i>
+                            <span data-i18n="nav.events">Events</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            <i class="fas fa-info-circle me-1"></i>
+                            <span data-i18n="nav.about">About</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope me-1"></i>
+                            <span data-i18n="nav.contact">Contact</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center justify-content-center gap-2">
+                    <button class="btn btn-outline-secondary btn-sm d-flex align-items-center gap-1" id="darkModeBtn"
+                        aria-label="Toggle dark mode">
+                        <!-- Content is populated by script.js -->
+                    </button>
+                    <button class="btn btn-outline-success btn-sm" id="langBtn" aria-label="Change language">
+                        🌐 <span id="langBtnText">EN</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-primary text-white py-5">
+        <div class="container text-center py-4">
+            <h1 class="display-4 fw-bold mb-3" data-i18n="hero.title">
+                Discover the Best Events in Syria
+            </h1>
+            <p class="lead mb-4" data-i18n="hero.subtitle">
+                Comprehensive platform for cultural, artistic and entertainment events
+            </p>
+            <a href="events.html" class="btn btn-light btn-lg">
+                <i class="fas fa-calendar-days me-2" style="color: rgb(27, 27, 27) !important;"></i>
+                <span data-i18n="buttons.browseEvents" style="color: rgb(27, 27, 27) !important;">Browse Events</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Team Info Alert -->
+    <div class="container my-4  team-black">
+        <div class="alert alert-info border-start border-primary border-5" role="alert">
+            <h5 class="alert-heading">
+                <i class="fas fa-users me-2" style="color: rgb(27, 27, 27) !important;"></i>
+                <span data-i18n="team.title" style="color: rgb(27, 27, 27) !important;">Project Team</span>
+            </h5>
+            <div class="d-flex flex-wrap gap-3 mt-3">
+                <span class="badge bg-primary fs-6" data-i18n="team.rahaf">صفاء احمد الملحم (safaa_192977_C2)</span>
+                <span class="badge bg-primary fs-6" data-i18n="team.osama">محمد أسامة الكردي Mhd_osama_233572 C3</span>
+                <span class="badge bg-primary fs-6" data-i18n="team.alaa">محمد حمزة جغنون (Hamzaa _192241_c7)</span>
+                <span class="badge bg-primary fs-6" data-i18n="team.charbel">علي عمران (Ali_262388 C3)</span>
+                <span class="badge bg-primary fs-6" data-i18n="team.ghufran">أمجد ماهر الزكي (amjad_294454_C8)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Categories -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold" data-i18n="categories.title">Browse by Category</h2>
+                <p class="text-muted" data-i18n="categories.subtitle">Choose your category</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <a href="events.html?category=موسيقى" class="text-decoration-none">
+                        <div class="card text-center h-100 border-0 shadow-sm hover-lift">
+                            <div class="card-body">
+                                <div class="display-3 text-warning mb-3">
+                                    <i class="fas fa-music"></i>
+                                </div>
+                                <h5 class="card-title" data-i18n="categories.music">Music</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-3 col-6">
+                    <a href="events.html?category=فنون" class="text-decoration-none">
+                        <div class="card text-center h-100 border-0 shadow-sm hover-lift">
+                            <div class="card-body">
+                                <div class="display-3 text-purple mb-3">
+                                    <i class="fas fa-palette"></i>
+                                </div>
+                                <h5 class="card-title" data-i18n="categories.arts">Arts</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-3 col-6">
+                    <a href="events.html?category=مهرجان" class="text-decoration-none">
+                        <div class="card text-center h-100 border-0 shadow-sm hover-lift">
+                            <div class="card-body">
+                                <div class="display-3 text-success mb-3">
+                                    <i class="fas fa-flag"></i>
+                                </div>
+                                <h5 class="card-title" data-i18n="categories.festival">Festival</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-3 col-6">
+                    <a href="events.html?category=مسرح" class="text-decoration-none">
+                        <div class="card text-center h-100 border-0 shadow-sm hover-lift">
+                            <div class="card-body">
+                                <div class="display-3 text-danger mb-3">
+                                    <i class="fas fa-theater-masks"></i>
+                                </div>
+                                <h5 class="card-title" data-i18n="categories.theater">Theater</h5>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Events -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold" data-i18n="featuredEvents.title">Featured Events</h2>
+                <p class="text-muted" data-i18n="featuredEvents.subtitle">Don't miss these upcoming events</p>
+            </div>
+
+            <div id="featuredCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="2"
+                        class="active"></button>
+                    <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="0"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://picsum.photos/seed/damascus1/1200/500" class="d-block w-100 rounded"
+                            alt="حفل موسيقي">
+                        <div class="carousel-caption bg-dark bg-opacity-75 rounded p-3">
+                            <h5 data-i18n="featuredEvents.event1.title">حفل موسيقي في قلعة دمشق</h5>
+                            <p data-i18n="featuredEvents.event1.description">أمسية طربية مميزة في قلب العاصمة</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://picsum.photos/seed/damascus2/1200/500" class="d-block w-100 rounded"
+                            alt="معرض فني">
+                        <div class="carousel-caption bg-dark bg-opacity-75 rounded p-3">
+                            <h5 data-i18n="featuredEvents.event2.title">معرض الفن التشكيلي المعاصر</h5>
+                            <p data-i18n="featuredEvents.event2.description">أعمال لفنانين سوريين مميزين</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://picsum.photos/seed/damascus3/1200/500" class="d-block w-100 rounded"
+                            alt="مهرجان">
+                        <div class="carousel-caption bg-dark bg-opacity-75 rounded p-3">
+                            <h5 data-i18n="featuredEvents.event3.title">مهرجان زهرة الياسمين</h5>
+                            <p data-i18n="featuredEvents.event3.description">احتفالية سنوية بعطر دمشق</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel"
+                    data-bs-slide="prev" aria-label="Previous">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden" data-i18n="carousel.prev">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel"
+                    data-bs-slide="next" aria-label="Next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden" data-i18n="carousel.next">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Events -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold" data-i18n="latestEvents.title">Latest Events</h2>
+                <p class="text-muted" data-i18n="latestEvents.subtitle">Recently added</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Event 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <img src="https://picsum.photos/seed/event1/400/250" class="card-img-top" alt="حفل موسيقي">
+                        <span class="badge bg-warning text-dark position-absolute m-3" data-i18n="categories.music">موسيقى</span>
+                        <div class="card-body">
+                            <h5 class="card-title" data-i18n="latestEvents.event1.title">حفل موسيقي في قلعة دمشق</h5>
+                            <p class="card-text text-muted">
+                                <i class="fas fa-calendar me-2"></i>15/11/2025
+                                <br>
+                                <i class="fas fa-map-marker-alt me-2" data-i18n="latestEvents.event1.location"></i>
+                            </p>
+                            <p class="card-text" data-i18n="latestEvents.event1.description">أمسية طربية مميزة تحييها فرقة "أصالة" للموسيقى العربية...</p>
+                            <a href="event.html?id=1" class="btn btn-primary w-100">
+                                <span data-i18n="buttons.viewDetails">View Details</span>
+                                <i class="fas fa-arrow-left ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <img src="https://picsum.photos/seed/event2/400/250" class="card-img-top" alt="معرض فني">
+                        <span class="badge bg-purple position-absolute m-3" data-i18n="categories.arts">فنون</span>
+                        <div class="card-body">
+                            <h5 class="card-title" data-i18n="latestEvents.event2.title">معرض الفن التشكيلي المعاصر</h5>
+                            <p class="card-text text-muted">
+                                <i class="fas fa-calendar me-2"></i>20/11/2025
+                                <br>
+                                <i class="fas fa-map-marker-alt me-2" data-i18n="latestEvents.event2.location"></i>
+                            </p>
+                            <p class="card-text" data-i18n="latestEvents.event2.description">عرض أعمال لفنانين سوريين صاعدين ومخضرمين...</p>
+                            <a href="event.html?id=2" class="btn btn-primary w-100">
+                                <span data-i18n="buttons.viewDetails">View Details</span>
+                                <i class="fas fa-arrow-left ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <img src="https://picsum.photos/seed/event3/400/250" class="card-img-top" alt="مهرجان">
+                        <span class="badge bg-success position-absolute m-3" data-i18n="categories.festival">مهرجان</span>
+                        <div class="card-body">
+                            <h5 class="card-title" data-i18n="latestEvents.event3.title">مهرجان زهرة الياسمين</h5>
+                            <p class="card-text text-muted">
+                                <i class="fas fa-calendar me-2"></i>05/12/2025
+                                <br>
+                                <i class="fas fa-map-marker-alt me-2" data-i18n="latestEvents.event3.location"></i>
+                            </p>
+                            <p class="card-text" data-i18n="latestEvents.event3.description">احتفالية سنوية بعطر دمشق مع فعاليات ثقافية متنوعة...</p>
+                            <a href="event.html?id=3" class="btn btn-primary w-100">
+                                <span data-i18n="buttons.viewDetails">View Details</span>
+                                <i class="fas fa-arrow-left ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="events.html" class="btn btn-outline-primary btn-lg">
+                    <span data-i18n="buttons.viewAllEvents">View All Events</span>
+                    <i class="fas fa-arrow-left ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-calendar-star me-2"></i>
+                        <span data-i18n="nav.brand">Syria Events</span>
+                    </h5>
+                    <p class="text-white-50" data-i18n="footer.description">
+                        Your first platform to discover featured events
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="mb-3" data-i18n="footer.quickLinks">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50 text-decoration-none"><i
+                                    class="fas fa-home me-2"></i><span data-i18n="nav.home">Home</span></a></li>
+                        <li><a href="events.html" class="text-white-50 text-decoration-none"><i
+                                    class="fas fa-calendar me-2"></i><span data-i18n="nav.events">Events</span></a></li>
+                        <li><a href="about.html" class="text-white-50 text-decoration-none"><i
+                                    class="fas fa-info me-2"></i><span data-i18n="nav.about">About</span></a></li>
+                        <li><a href="contact.html" class="text-white-50 text-decoration-none"><i
+                                    class="fas fa-envelope me-2"></i><span data-i18n="nav.contact">Contact</span></a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="mb-3" data-i18n="footer.contactUs">Contact Us</h5>
+                    <p class="text-white-50">
+                        <i class="fas fa-envelope me-2"></i>info@syriaevents.sy<br>
+                        <i class="fas fa-phone me-2"></i>+963 11 123 4567
+                    </p>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="text-center text-white-50">
+                <p class="mb-0" data-i18n="footer.copyright">
+                    © 2025 Syria Events. All rights reserved
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="btn btn-primary rounded-circle position-fixed bottom-0 end-0 m-4" id="scrollTopBtn"
+        style="display: none; width: 50px; height: 50px;">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

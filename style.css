@@ -1,0 +1,137 @@
+/* ==========================================
+   Custom CSS - Minimal (Bootstrap First)
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+body {
+    font-family: "Tajawal" !important;
+}
+
+/* Custom Colors for Categories */
+.text-purple {
+    color: #a855f7 !important;
+}
+
+.bg-purple {
+    background-color: #a855f7 !important;
+}
+
+/* Hover Lift Effect */
+.hover-lift {
+    transition: all 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Circular Images */
+.rounded-circle-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid var(--bs-primary);
+}
+
+/* Dark Mode Adjustments */
+[data-bs-theme="dark"] {
+    background-color: #212529;
+    color: #f8f9fa !important;
+}
+
+[data-bs-theme="dark"] .navbar {
+    background-color: #343a40 !important;
+}
+
+[data-bs-theme="dark"] .card,
+[data-bs-theme="dark"] .py-5,
+[data-bs-theme="dark"] .list-group-item,
+[data-bs-theme="dark"] body {
+    background-color: #343a40;
+    border-color: #495057;
+    color: #f8f9fa;
+}
+
+[data-bs-theme="dark"] .card,
+[data-bs-theme="dark"] h2,
+[data-bs-theme="dark"] p,
+[data-bs-theme="dark"] .text-muted,
+[data-bs-theme="dark"] span,
+[data-bs-theme="dark"] i,
+[data-bs-theme="dark"] h5,
+[data-bs-theme="dark"] .form-text {
+    color: #d6d7d9 !important;
+}
+
+[data-bs-theme="dark"] .bg-light {
+    background-color: #2b3035 !important;
+}
+
+/* Scroll to Top Button Enhancement */
+#scrollTopBtn {
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Navbar Active Link */
+.navbar-nav .nav-link.active {
+    font-weight: bold;
+    color: var(--bs-primary) !important;
+}
+
+/* Badge Positioning */
+.position-absolute.m-3 {
+    top: 0;
+    right: 0;
+    z-index: 10;
+}
+
+/* Carousel Caption Enhancement */
+.carousel-caption {
+    right: 15%;
+    left: 15%;
+    bottom: 1.25rem;
+}
+
+/* Footer Links Hover */
+footer a:hover {
+    color: var(--bs-light) !important;
+    text-decoration: underline !important;
+}
+
+/* Form Control Focus (Bootstrap Override) */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Alert Enhancements */
+.alert {
+    border-radius: 0.5rem;
+}
+
+/* Card Image Overlay */
+.card-img-overlay {
+    background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.7));
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+/* Print Styles */
+@media print {
+
+    .navbar,
+    footer,
+    #scrollTopBtn,
+    .btn {
+        display: none !important;
+    }
+}
